@@ -27,7 +27,7 @@ import anthropic
 # ── Constants ─────────────────────────────────────────────────────────────────
 
 MAX_CONTENT_CHARS = 9000   # ~3k tokens — enough for 8-15 lectures
-MODEL             = "claude-sonnet-4-5"
+MODEL             = "claude-sonnet-5-5"
 
 
 # ── JSON Schema prompt ────────────────────────────────────────────────────────
